@@ -58,11 +58,12 @@
 
 ## 📌 Featured Projects
 
-> *Tip: Replace these placeholders with your top 2–3 pinned repositories so recruiters see your stack in action.*
 
-- **[Project Name 1](https://github.com/Thasan112)** — *AWS / Terraform / Python* — One-line description of the problem solved and architecture built.
-- **[Project Name 2](https://github.com/Thasan112)** — *Azure / Databricks / Fabric* — One-line description of your data pipeline or analytics solution.
-- **[Project Name 3](https://github.com/Thasan112)** — *LangChain / Bedrock / Docker* — One-line description of your GenAI or ML workflow.
+## 📌 Featured Projects
+
+- **[NYC Data Lakehouse Pipeline](https://github.com/Thasan112)** — *Microsoft Fabric · Lakehouse · Data Pipelines* — End-to-end data pipeline processing NYC datasets for analytics and reporting.
+- **[.NET Cloud Modernization](https://github.com/Thasan112)** — *Docker · Azure Container Registry (ACR) · Azure Container Instances (ACI)* — Containerized a .NET application and deployed it on serverless Azure container infrastructure.
+- **[Event-Driven Serverless Workflow](https://github.com/Thasan112)** — *AWS Lambda · Amazon SNS* — Event-driven serverless architecture using AWS Lambda and SNS for automated notifications and processing.
 
 ---
 
